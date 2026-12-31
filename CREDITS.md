@@ -18,13 +18,15 @@ the sets are used unchanged.
 | Bark upscale | DeadAir-x64 project (from the game's own textures) | Part of the port | Eight bark textures in `textures/trees` |
 | Backpack scene bags (1.6.0) | Dead Air: Refined | Part of the mod | `meshes/dynamics/weapons/wpn_eat/backpack/dar_bag_*_hud.ogf`, `textures/act/dar_bag_*`: a bag for every kind of backpack the slot holds and a cheap default one, modelled and textured procedurally by the project (`tools/scene_bag`). Each sits on the original bag's two-bone skeleton and keeps its outer size, and the zipper runs along the pull's own path, so the hands meet the bag where they did; the motions stay Mirrowel's (row below) |
 | Landing roll sound | Dead Air: Refined (the project's own recording, 05.09.2026) | Part of the mod | `sounds/actor/fall_roll.ogg` - converted to mono 44.1 kHz and given the X-Ray ogg comment by the project |
+| Bullet ricochets | **cedarstudios**, recordings [148840](https://freesound.org/s/148840/), [148827](https://freesound.org/s/148827/), [148833](https://freesound.org/s/148833/) | CC0 (public domain) | `sounds/dead_air_x64/ricochet` - cut by `tools/audio/ricochet_sounds.py` |
+| Steps in snow (1.7.0) | **Corsica_S**, cut into single steps by **Iwan Gabovitch** (qubodup), <https://opengameart.org/content/41-snow-shoe-steps> | CC0 | `sounds/dead_air_x64/snow/step_*.ogg` |
 | **FDDA 0.9b** (food, drink, drugs, harvest) | **Feel_Fried** | Public Domain | `enhanced_animations.script`, `take_item_anim.script`, `ciga_effects.script`, the `item_ea_*` hud sections, `meshes/dynamics/weapons/wpn_eat`, `meshes/anomaly_weapons/hud_hands_animation/zzzz_ea_*`, `textures/usable_items`, `sounds/interface/item_usage`, `anims/itemuse_anm_effects` |
-| **Ledge Grabbing** (parkour) | **themrdemonized** | MIT | `demonized_ledge_grabbing.script` and its helpers, `climbing_in.omf`, the baked camera curves |
 | **FDDA Enhanced Animations - Food and Drinks** | **Mirrowel** | Creative Commons | `ea_addon_mirrowel.ltx`, `zzzz_ea_a_main.omf`, the matching item models; for the backpack scene only the motions: `zzzz_ea_backpack.omf` (hands) and `wpn_backpack_act_hud_anm.omf` (the zipper pull) |
 | **Headgear Animations** (helmets) | **lizzardman** | Permission given publicly on 27.08.2026 ("everything in open access may be used freely") | `headgear_*` omfs, `meshes/dynamics/weapons/wpn_headgear`, `textures/headgear_hud`, `sounds/actor/headgear_hud` |
 | **FDDA Redone / "Anomation"** (outfits, body search) | **lizzardman** | Same permission | `liz_*` omfs, `meshes/anomaly_weapons/liz_outfit_animations`, `textures/liz_outfit_animations`, `sounds/actor/liz_*` |
 | **MFS bread and sausage anims** | **ZeburG** / MFS team, <https://www.moddb.com/members/zeburg> | Author's permission (via the DeadAir-x64 project) | `mfs_*` omfs, `meshes/dynamics/mfs`, `textures/usable_items/mfs`, `sounds/interface/item_usage/mfs_*` |
 | 3D PDA | Gunslinger team | See `README.md` | `meshes/dynamics/devices/dev_pda`, `pda_hands_animation.omf`, `textures/item/item_kpk*`, `textures/ui/ui_deadpda*`, `ui_pda_loadscreen*`, `meshes/gwr`, `textures/gwr` |
+| 3D PDA hand motions on the Dead Air hands rig | **Dead Air: Weapons Evolution** addon | Part of the addon | the show, holster and walk clips of `pda_hands_animation.omf` (the rest of the set is carried over by `tools/animation/pda_hands_da.py`, calibrated on the addon's rest pose); the device scale and its seat in the palms |
 
 ## Who has to be notified
 
@@ -36,7 +38,7 @@ provide) and, for lizzardman and ZeburG, the permission already given. ModDB pro
 question come up: lizzardman <https://www.moddb.com/members/lizzardman>, ZeburG
 <https://www.moddb.com/members/zeburg>.
 
-No e-mail address exists for Feel_Fried, themrdemonized, Mirrowel, lizzardman or ZeburG in any
+No e-mail address exists for Feel_Fried, Mirrowel, lizzardman or ZeburG in any
 of the source repositories.
 
 The pipeline that makes the project's textures (upscale, palette lock, bump re-encode, tree card

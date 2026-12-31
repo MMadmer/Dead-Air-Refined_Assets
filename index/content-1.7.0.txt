@@ -1,0 +1,542 @@
+version=1.7.0
+content-id=7aeba1a2480a1fd168ff6ea82a68c5d8186d329f054cd7c06effa27868444b12
+published=2026-12-31T20:19:20Z
+[assets]
+bundle	content-1.6.8	xtra_dead_air_x64_content_anims_00_40f00d5da74a42c8.xdb0	452478	40f00d5da74a42c8745841d06c2cbd59f48650ccb3ef51f8a208807e551309df
+bundle	content-1.7.0	xtra_dead_air_x64_content_meshes_00_be484294ef902787.xdb0	52598234	be484294ef9027879ab355913a681463e096cafcc62c6df8566011e506533f04
+bundle	content-1.7.0	xtra_dead_air_x64_content_meshes_01_6ec60c818a4d7e63.xdb0	89173497	6ec60c818a4d7e63df6c6841864e0f886484f0596a1272a95243c2dad3c4d402
+bundle	content-1.7.0	xtra_dead_air_x64_content_meshes_02_df14eb3dad5f3718.xdb0	96859153	df14eb3dad5f371821e877d5c751ebf016aaeebfbae1ead18cf41058c9b92324
+bundle	content-1.7.0	xtra_dead_air_x64_content_meshes_03_d1d384db0ceb8e16.xdb0	114941313	d1d384db0ceb8e16de6ae18a6554ffb41690a4267f9cff77d33471ffc2342b3e
+bundle	content-1.7.0	xtra_dead_air_x64_content_meshes_04_f62ace68af5aef5c.xdb0	90829001	f62ace68af5aef5ceba40da2b8261737e5bfbd726f5ea3f33c81ea9bfacf357e
+bundle	content-1.7.0	xtra_dead_air_x64_content_meshes_05_cfef63c9537715b6.xdb0	103842528	cfef63c9537715b64b49bce4ab62cd0a2d9b98390e0e510264a51ba10791a1b9
+bundle	content-1.7.0	xtra_dead_air_x64_content_meshes_06_2f4a235314677364.xdb0	103430462	2f4a23531467736431a02d98c207f501d61859734aacd450384751e045d0da80
+bundle	content-1.7.0	xtra_dead_air_x64_content_meshes_07_052c216a6ed4f9a6.xdb0	101436984	052c216a6ed4f9a6969ab15f820f1d51dd34bfd96ac4613d25d034e51cb4cd03
+bundle	content-1.7.0	xtra_dead_air_x64_content_meshes_08_ca80214056b7cdd4.xdb0	101844590	ca80214056b7cdd4470419da10805c86a400e990ef2faa8a525cdd4bb2a35511
+bundle	content-1.7.0	xtra_dead_air_x64_content_meshes_09_f84ae320daf2e964.xdb0	91022031	f84ae320daf2e9641f04b70f0bc1af048b80ca755dd74ede740ff57c7a02cc4a
+bundle	content-1.7.0	xtra_dead_air_x64_content_meshes_10_e384676cefb175a1.xdb0	91958930	e384676cefb175a1eaf3467fdfdaea08ec741c92de8ecf3f104ee097d682cd4c
+bundle	content-1.7.0	xtra_dead_air_x64_content_meshes_11_9cbe7e29305055b0.xdb0	92554226	9cbe7e29305055b0cff8fa5113660203a003aee3d0fd079df67d7bed70e7665e
+bundle	content-1.7.0	xtra_dead_air_x64_content_meshes_12_82f5a1bd3bfc3b73.xdb0	90479868	82f5a1bd3bfc3b739acb9eccdf9a496435c76009ad539c79a67848b45bbbabdd
+bundle	content-1.7.0	xtra_dead_air_x64_content_sounds_00_f10c1f387b7e8bc2.xdb0	4914596	f10c1f387b7e8bc2f26ad343d7796078a88074e0b1168f368ca7b1424297146c
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_00_8007ce298dbdbf82.xdb0	303578317	8007ce298dbdbf82ca5de147144d80c063c69620fef81898078f5e65b147e963
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_01_f7a0d880900cd41f.xdb0	229052051	f7a0d880900cd41f6eb28bcfe37d4319ae202d0c764a2fb6d727abcb4867cab2
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_02_8777319d3f9a53de.xdb0	834529370	8777319d3f9a53deb59f43bfc9e2cdacf309958d8637c7ef7663b057d605eb3f
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_03_a85959242b5e1967.xdb0	972248099	a85959242b5e196734a01696f2f85a6eecbf547ddeccae04e1399330c3c25d83
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_04_d498977409582923.xdb0	535674148	d49897740958292376fd2a28429ff8fe960a941cf4f79e1db6e8f8bc88eb5d58
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_05_adb17f0bfab14948.xdb0	330971361	adb17f0bfab14948fa15c14ebb57a5f29c6e384866a178b17eebaf4128cad80f
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_06_126404bdde026463.xdb0	312481192	126404bdde026463bf5689fb7ff9a8d7fb94a2fe44d7f98a5bbb604469652fd6
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_07_c49890b9fa926e89.xdb0	314759911	c49890b9fa926e89b1322eba055b88f98fbd212c4628b69aee60f2c5219a8ca8
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_08_3c1f3732fd7f73ef.xdb0	240481989	3c1f3732fd7f73ef33c6fdd187f7b1b7ecd984650dbafd59f36f82f01055fd1d
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_09_9230fc7e2f6a70be.xdb0	206932587	9230fc7e2f6a70be6e426a208ef293a3d0e93ad9ae63f0102d420b2c21e381ec
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_10_067d008226a66df6.xdb0	256557723	067d008226a66df60f60ad96409233435e0237f6fb423e4603911dd2409eb6c9
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_11_c7c0bc3594abd6eb.xdb0	318430051	c7c0bc3594abd6ebebfd45c478837e6c669360b9e8cf56f86cc5a26fb126b94c
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_12_ef6a47fe19bc4510.xdb0	215915971	ef6a47fe19bc4510b408eba57071df82d780515896b59cc73fadb6cfac28be23
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_13_a8ce47aaea903ddb.xdb0	146637522	a8ce47aaea903ddb2ce1d4a752c7b9c7aa7e25674f8de58d8dade55ca8428608
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_14_0bdfd9a914e07cf2.xdb0	184556159	0bdfd9a914e07cf255aecefbe8fc63277a1137009b31ccaafbd019fb17cec90e
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_15_ca5b1ab47767d296.xdb0	174421910	ca5b1ab47767d296c9982f522f896ea93d5ed5548660cee669fc1931bfd0d532
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_16_fdb5e64aa8abda37.xdb0	216302435	fdb5e64aa8abda37282c15754f739d5255a854e452dcc50ffb2c618d34212516
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_17_c454ffc5e23cd1a9.xdb0	199525099	c454ffc5e23cd1a9f7b913589d2f1eb8aac6317ff519c1c3f0646e964ea79007
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_18_41adb7ac8b88b9de.xdb0	199525090	41adb7ac8b88b9de96d0fd1309d752681b31f9c5b1bb33fe193bd5b25e10f44d
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_19_a747bede69b77177.xdb0	86621033	a747bede69b771770f79a1c6c748b3369ca4025e96bbc15c8f2461fbf3e5a63e
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_20_2290a7391040095c.xdb0	4893976	2290a7391040095cbabc84ddef6a31cd2a3d03aea3f1ee44c270c3cb305c71ae
+bundle	content-1.6.8	xtra_dead_air_x64_content_textures_22_0dfea112a9f0940c.xdb0	47781180	0dfea112a9f0940c39d2d99a7d7e3fdb03d77868a308395cf2672bdf2b684bac
+bundle	content-1.7.0	xtra_dead_air_x64_content_textures_23_32bad779b0b2b92f.xdb0	288846923	32bad779b0b2b92f3811d1d168ae18ddc4b61ecd7cb3aeecfa5b5b9a4144c619
+chunks	content-1.6.8	xtra_dead_air_x64_content_anims_00_40f00d5da74a42c8.xdb0.chunks	172	7e9c372542ab136cace64828999bfc8ae2e776aec99a21878239234509440b32
+chunks	content-1.7.0	xtra_dead_air_x64_content_meshes_00_be484294ef902787.xdb0.chunks	19772	3a3b89f7366c60afef5dd6644d8ffb540abb27fda0af937828652dc565b5b07d
+chunks	content-1.7.0	xtra_dead_air_x64_content_meshes_01_6ec60c818a4d7e63.xdb0.chunks	38332	ea5042d4c833c6ec6bc0b86b419915ab403373a80ed6c3fc3d5df375e168ba14
+chunks	content-1.7.0	xtra_dead_air_x64_content_meshes_02_df14eb3dad5f3718.xdb0.chunks	42112	ce5a4ab671f33c6feccadc6756077316d606247209b7c6fe43d6c2af291286ac
+chunks	content-1.7.0	xtra_dead_air_x64_content_meshes_03_d1d384db0ceb8e16.xdb0.chunks	49032	0a1db93b93999875fe5775965cf11051b4b659dc614fe1b82089aceb97ef4405
+chunks	content-1.7.0	xtra_dead_air_x64_content_meshes_04_f62ace68af5aef5c.xdb0.chunks	38212	ddcbdc84316f850abcc8b1c00311fc28e7e43d2289da4add3b2d9e74345f0fa2
+chunks	content-1.7.0	xtra_dead_air_x64_content_meshes_05_cfef63c9537715b6.xdb0.chunks	45252	74135bf9693127ffcbba99cd89fd1965692621c7e5c49c4a3b17f7f58dbfa6cb
+chunks	content-1.7.0	xtra_dead_air_x64_content_meshes_06_2f4a235314677364.xdb0.chunks	44112	0f6837e9e9a95d7d7ddb558dfde6c37db55053d3600a93d31c2695b508ca0c3c
+chunks	content-1.7.0	xtra_dead_air_x64_content_meshes_07_052c216a6ed4f9a6.xdb0.chunks	44172	718f8cefe46cff36f6b73dedf9da0aa458588779301025b19182d9681d92b67b
+chunks	content-1.7.0	xtra_dead_air_x64_content_meshes_08_ca80214056b7cdd4.xdb0.chunks	44632	4129529e70a8a647161f6a1094f7f604d04c36d997f8d523bfc00ff00cd98602
+chunks	content-1.7.0	xtra_dead_air_x64_content_meshes_09_f84ae320daf2e964.xdb0.chunks	39812	a8f43ab5e5b7b228e4e30b2fc80e6b3af313730ef5dff5816794e4bfd3274fe0
+chunks	content-1.7.0	xtra_dead_air_x64_content_meshes_10_e384676cefb175a1.xdb0.chunks	39952	e311b78bb79a53e1c3a583af95624c5efa70632eccffda4b502a524da190b5ed
+chunks	content-1.7.0	xtra_dead_air_x64_content_meshes_11_9cbe7e29305055b0.xdb0.chunks	40852	8257ea23d8a4faf6afafb65ec65e362672ece0313c9d0dc8d9ae01300b0a9aaf
+chunks	content-1.7.0	xtra_dead_air_x64_content_meshes_12_82f5a1bd3bfc3b73.xdb0.chunks	39112	b3da18069e7b4af336425f42ebd50b502061415c8386c4c8962a5c69d953084a
+chunks	content-1.7.0	xtra_dead_air_x64_content_sounds_00_f10c1f387b7e8bc2.xdb0.chunks	2212	dd75f4a70c2499cf5d0146f1f500273e5e034880a3300ac4dacfcc5b503bd7f7
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_00_8007ce298dbdbf82.xdb0.chunks	129212	b665076ec9d9596e2bc731a95a4700ae58e92f5daec43678aa1ac93b5e80c4d5
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_01_f7a0d880900cd41f.xdb0.chunks	106852	8a4a51b24e08a7da75a2f17b51bb9c754be86a86c58aca6e07737a02fd5ae480
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_02_8777319d3f9a53de.xdb0.chunks	388932	c5aee399fe650c299f4431ca10700232ae11b568b29df2fbc0e91e0d51e001ae
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_03_a85959242b5e1967.xdb0.chunks	459312	63a5194b028a5fddbc487ff3e064624ddb6fa80e853fbc5e15d425f18bf0317e
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_04_d498977409582923.xdb0.chunks	253452	c415cec0c1b0322d66d0cd3fb83eb4e48da622f175f3c857fb7aafe71b788e66
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_05_adb17f0bfab14948.xdb0.chunks	109672	b06fa3584660ff0c9ccf4c3527c3297686e157c18687ff8108f0cfb5237094ac
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_06_126404bdde026463.xdb0.chunks	142272	9968ecac7e4566dc1e73c6762d1b27a89b0b8d5ce383b5e36f7f8b426f071584
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_07_c49890b9fa926e89.xdb0.chunks	148612	971cecf28acef57e4d2554cc660ca91f86dde307d1b92e109f1cb0cb7b8e55af
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_08_3c1f3732fd7f73ef.xdb0.chunks	112192	406e999a89a2dc35805d9e2d057e83d54dc8ceb0004be85acb5e1e39f75229e3
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_09_9230fc7e2f6a70be.xdb0.chunks	97392	45ee36c9c2b497642c94d3decf97227c1adc5ea13e99da13d9bbc1ccb7a3f3f1
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_10_067d008226a66df6.xdb0.chunks	119672	9cd802df364c6395ea89d2a8db6ece93488da3f7d02b82927aee69621da7970b
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_11_c7c0bc3594abd6eb.xdb0.chunks	150432	5dbefbf8cdd55fe326cfaaa2843a22fcfd0dcc63c620f789fb19660419efc714
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_12_ef6a47fe19bc4510.xdb0.chunks	69952	cb684105486332ee742b728d7f4b2204baefefcb1fa17734cbc342ba1b30f0f6
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_13_a8ce47aaea903ddb.xdb0.chunks	59892	b464390b4453975c22e7ccb8482b9a7e086ff8da5f98f0fd7a1b6fe10a32ecc1
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_14_0bdfd9a914e07cf2.xdb0.chunks	83332	f9513ccd34afbff2b4336f22c1981be779e149907800db9e97714ce034be831e
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_15_ca5b1ab47767d296.xdb0.chunks	58912	0434b9f96afbdd15838d41921ec3b3173fc911b5c68ec9baca60c956d750b3dd
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_16_fdb5e64aa8abda37.xdb0.chunks	69912	5b07fb56d6fe51423051bebb819eb342102496c34327e6a97109c12558f212de
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_17_c454ffc5e23cd1a9.xdb0.chunks	67772	893389d9a23e151f36f121c9d7998c93110e33c5610bde88fec4b5b8e437b01d
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_18_41adb7ac8b88b9de.xdb0.chunks	63492	04a1c2a93e12f00f263479e9b8891aa3d08a7e0d981d62b75a786d967c07574e
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_19_a747bede69b77177.xdb0.chunks	28852	eb8ecd6a4b253c59371b5cc355fa615968db00970df5070b7e9c284ece59ab19
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_20_2290a7391040095c.xdb0.chunks	1472	6820c7d822e2791046ecc8c1e3c44363b93131770a9fd65167ef7d3e54d12119
+chunks	content-1.6.8	xtra_dead_air_x64_content_textures_22_0dfea112a9f0940c.xdb0.chunks	11692	3c223b2c56bbe7669fdf7fd5201734a1e204bed270eb3c5824613a4f0c4385e6
+chunks	content-1.7.0	xtra_dead_air_x64_content_textures_23_32bad779b0b2b92f.xdb0.chunks	116332	50da9b64d3e7490f9dc8a71c89e6753e4c9ff305ab48ec902fab2b93113c8edc
+pack	content-1.6.8	xtra_dead_air_x64_content_anims_00_40f00d5da74a42c8.xdb0.pack	52209	4ae1fb64e18dc5f2ced5aa8f44c25f2c62eb0f70f39ad50771f5fd8d995e70b0
+pack	content-1.7.0	xtra_dead_air_x64_content_meshes_00_be484294ef902787.xdb0.pack	30184423	7cdadac7ab6353d23e61083b0d3db326789a34a345ce0b3e9d335fe4bd334eb0
+pack	content-1.7.0	xtra_dead_air_x64_content_meshes_01_6ec60c818a4d7e63.xdb0.pack	64640414	ca0940b3f48c89eb17947d0250799fe78c1691af94fb0c4b684c5d4b73e43efc
+pack	content-1.7.0	xtra_dead_air_x64_content_meshes_02_df14eb3dad5f3718.xdb0.pack	70298286	7dd856a67b102f1166c464139e5b6c52ff439480d41d57ac5e4bcf2dcbd40e21
+pack	content-1.7.0	xtra_dead_air_x64_content_meshes_03_d1d384db0ceb8e16.xdb0.pack	83433305	6697c58c3caaa9664cadd2a4ae7eba9c3f5dc017965daefd2a98aa95eb1cba8f
+pack	content-1.7.0	xtra_dead_air_x64_content_meshes_04_f62ace68af5aef5c.xdb0.pack	65897166	f30d33bbd3cb062f5ce1544a0595bacfeedcb92a31f2067cbff30a1a534c903f
+pack	content-1.7.0	xtra_dead_air_x64_content_meshes_05_cfef63c9537715b6.xdb0.pack	75246230	ae80e6618f4ea5ca4c495a9fb00724a1fe4744138ea8f82a63963635ea11fedf
+pack	content-1.7.0	xtra_dead_air_x64_content_meshes_06_2f4a235314677364.xdb0.pack	75325834	adda748469e9b3730f4d4ff4b5bd5ff31ccbc4c6a50740db6bcb74e960b778b0
+pack	content-1.7.0	xtra_dead_air_x64_content_meshes_07_052c216a6ed4f9a6.xdb0.pack	73243438	e2486db12685c4c4c36d6f16a5ad329edb2ad154d20c937f4afa0982d02b7c58
+pack	content-1.7.0	xtra_dead_air_x64_content_meshes_08_ca80214056b7cdd4.xdb0.pack	73942877	2d2ec158dd68bd07512fc827a385e5a4910d980a42d3faec210dc20c43436743
+pack	content-1.7.0	xtra_dead_air_x64_content_meshes_09_f84ae320daf2e964.xdb0.pack	66418335	c308bf34b04ff79d6fe6139adc59a696b67b55ce469994d8d62376565094cc69
+pack	content-1.7.0	xtra_dead_air_x64_content_meshes_10_e384676cefb175a1.xdb0.pack	67322287	ee7c0f139b894b5cec1e08cd4e0ab267b6dd0455c9925114b410af742927e2e6
+pack	content-1.7.0	xtra_dead_air_x64_content_meshes_11_9cbe7e29305055b0.xdb0.pack	67771337	e4d37e2c800bd716fbf77ef8921b4de9b30f2e5678c0f0db73ff23d671e1d031
+pack	content-1.7.0	xtra_dead_air_x64_content_meshes_12_82f5a1bd3bfc3b73.xdb0.pack	66091596	6ddb1d0d4acc526d34f4876d3ce3b6a82851c556c885ad073790afdd930df060
+pack	content-1.7.0	xtra_dead_air_x64_content_sounds_00_f10c1f387b7e8bc2.xdb0.pack	4468152	321a9c35ecc84248d0b29524f8e313c4f98c456786130e76e8d34b8849bd26bd
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_00_8007ce298dbdbf82.xdb0.pack	200158501	d01c6887d80aad030d0c05a58e21f7eb39a766a0ed79f8950672e7d9b490ca53
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_01_f7a0d880900cd41f.xdb0.pack	173260289	955cec98d2a6fdc611b2f5df72d847da34ada8e0af6df42950a3cc447de456f1
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_02_8777319d3f9a53de.xdb0.pack	663675999	7be7c48de5e3b1b967baa459773dcb4b7956457d9fe0bdcc07ea300077d81e9d
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_03_a85959242b5e1967.xdb0.pack	781597177	635cca0f6c5a8b596e58300ba53d27992223568eed19a1d7035d7719ab7a4ac4
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_04_d498977409582923.xdb0.pack	419550521	665c46e0748d803921d5f9ea570b95e1810db276722eaddfd0e64ca79f71c41f
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_05_adb17f0bfab14948.xdb0.pack	121509918	3033286e3bfda1fc5477891a2079784f93e1f69d1244c16ba7998ce1b2f12db4
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_06_126404bdde026463.xdb0.pack	271628756	49c471a319cc4d489254fd3b85a7f926ee265b1f35466534d8b7450d7e114084
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_07_c49890b9fa926e89.xdb0.pack	253160869	bb1ada77e151385f8a32ac9f1231eac0f86c07c2307f13d35342f9a72c92cdff
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_08_3c1f3732fd7f73ef.xdb0.pack	208435729	3e13ee7eb1d0caa2a7800d7bb2a7580708f225a5ef726a691b2ea54346c340a1
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_09_9230fc7e2f6a70be.xdb0.pack	162639316	84e1204f1a30c475c289aa898c73721844f320463a203009171191bbfba2a309
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_10_067d008226a66df6.xdb0.pack	208294703	0cca68d68a2cc410204a95f3a3a4d1d395d1ebb586e11d64ab589d46e14aa453
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_11_c7c0bc3594abd6eb.xdb0.pack	252647380	0034956fd6f7c881411bdac0b52834f0a09cac4fd6e65b250f3eea3fd4b6896f
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_12_ef6a47fe19bc4510.xdb0.pack	93801253	bc585faa1f65129845daeaae3f45a41b8d5936f23877f92dcbdaa083444831ba
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_13_a8ce47aaea903ddb.xdb0.pack	90173682	386edaa92779a7db8140d4045ddd4bd858b2cd05351d4e6870bfc7ce55a08126
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_14_0bdfd9a914e07cf2.xdb0.pack	146565171	eae1e4eb00ada3c94090be6e5809384d208cbbd57f91b6c73efe52fe56237077
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_15_ca5b1ab47767d296.xdb0.pack	80407803	741bdefb0ac1b8ecf74ae8205ae84693e2cfff6341843f09682e4e90daaa72f3
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_16_fdb5e64aa8abda37.xdb0.pack	94220582	1626b0413885b221448cfe64ef6d55504d7284978a21cf939369c257b45913f8
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_17_c454ffc5e23cd1a9.xdb0.pack	83127794	f0f09c6883aa9cb2e6e1a17445fd4c55304d340d72e9951bad7694f6eb6bdd31
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_18_41adb7ac8b88b9de.xdb0.pack	80808495	57f292408abc8f9e9676cae45d8033a41ca71dfac2a3198b01fce50f1b9f1dd3
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_19_a747bede69b77177.xdb0.pack	38523097	a0a3ad5db39535564adbc7196365e5ef5a4ca0376bfcaa736212b1a04e9b31fb
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_20_2290a7391040095c.xdb0.pack	2065910	563a0bcf483ad0c452e1a843c4575087f4292457e141ad3f0fd93e0ccd2e49ab
+pack	content-1.6.8	xtra_dead_air_x64_content_textures_22_0dfea112a9f0940c.xdb0.pack	11867934	12483e9d0970100027560535da4bfbace367f0c745642fb14cec2f242cebf5c2
+pack	content-1.7.0	xtra_dead_air_x64_content_textures_23_32bad779b0b2b92f.xdb0.pack	215173770	221bc24e061b3aec148825c1d5984b9e50fe151593abb41c5a88960e5b3f89a2
+[groups.ltx]
+; Content bundle layout for Dead Air: Refined.
+;
+; Content is split into bundles so that changing one texture re-publishes one bundle instead
+; of the whole set. A bundle is an .xdb0 archive whose filename carries the SHA-256 of the
+; packed file, so unchanged content keeps its name and is never re-uploaded or re-downloaded.
+;
+; THE ASSIGNMENT TABLE BELOW IS APPEND-ONLY.
+; Editing or removing a line moves files between bundles, which changes both bundles' bytes,
+; which changes both filenames - and every installed player re-downloads both. New directories
+; are appended automatically by the builder into the smallest shard of their group; that edit
+; is committed and reviewed like any other, but existing lines are never touched.
+;
+; Sharding is an explicit directory table rather than `hash % shard_count` precisely because
+; the shard count WILL grow: a modulo scheme re-shuffles every file the moment it changes, so
+; a single new bundle would cost a full re-download of everything.
+
+[groups]
+; group name = the gamedata subtree it draws from
+textures        = textures
+meshes          = meshes
+sounds          = sounds
+anims           = anims
+
+[shard]
+; A shard aims for this size. It is a target, not a limit: a directory is never split across
+; shards, so one oversized directory produces one oversized bundle (the builder warns).
+target_mb       = 250
+; Hard ceiling per bundle file. GitHub refuses a release asset above 2 GiB.
+max_mb          = 1536
+
+[compress]
+; Kinds whose files are compressed inside their bundle, every file on its own (LZO, what the engine reads natively).
+; The rest are stored. A kind belongs here when it shrinks by a lot and is read whole: a SpeedTree model keeps 35 % of
+; its size and unpacks in 5-10 ms. Textures do not (block-compressed pixels keep 77-97 %).
+; Adding a kind repacks every bundle that holds one, and every player downloads those bundles again.
+extensions      = .st9
+
+[assign]
+; <root>/<first path component> = <shard index>
+textures/act            = 00
+textures/item           = 00
+textures/ui             = 01
+meshes/dynamics         = 00
+sounds/dead_air_x64     = 00
+sounds/detectorshud     = 00
+sounds/items            = 00
+anims/camera_effects    = 00
+textures/crete          = 02
+textures/mtl            = 03
+textures/ston           = 04
+textures/usable_items   = 05
+textures/detail         = 06
+textures/wall           = 07
+textures/prop           = 01
+textures/grnd           = 08
+textures/door           = 09
+textures/briks          = 10
+textures/wood           = 11
+textures/trees          = 12
+textures/floor          = 00
+textures/wind           = 13
+textures/headgear_hud   = 13
+textures/tile           = 14
+textures/water          = 14
+textures/veh            = 12
+textures/roof           = 11
+textures/glass          = 10
+textures/glas           = 10
+meshes/anomaly_weapons  = 00
+textures/liz_outfit_animations= 09
+sounds/interface        = 00
+textures/gwr            = 10
+meshes/gwr              = 00
+sounds/actor            = 00
+anims/itemuse_anm_effects= 00
+anims/inverted_itemuse_anm_effects= 00
+textures/drink          = 10
+textures/seasons/spring_early/levels/jupiter = 15
+textures/seasons/spring_early/levels/k00_marsh = 15
+textures/seasons/spring_early/levels/k01_darkscape = 15
+textures/seasons/spring_early/levels/k02_trucks_cemetery = 15
+textures/seasons/spring_early/levels/l01_escape = 15
+textures/seasons/spring_early/levels/l02_garbage = 15
+textures/seasons/spring_early/levels/l03_agroprom = 15
+textures/seasons/spring_early/levels/l04_darkvalley = 15
+textures/seasons/spring_early/levels/l05_bar = 15
+textures/seasons/spring_early/levels/l06_rostok = 15
+textures/seasons/spring_early/levels/l08_yantar = 15
+textures/seasons/spring_early/levels/l09_deadcity = 15
+textures/seasons/spring_early/levels/l10_limansk = 15
+textures/seasons/spring_early/levels/l10_radar = 15
+textures/seasons/spring_early/levels/l10_red_forest = 15
+textures/seasons/spring_early/levels/l11_hospital = 15
+textures/seasons/spring_early/levels/l11_pripyat = 15
+textures/seasons/spring_early/levels/l12_stancia = 15
+textures/seasons/spring_early/levels/l12_stancia_2 = 15
+textures/seasons/spring_early/levels/l13_generators = 15
+textures/seasons/spring_early/levels/new_military = 15
+textures/seasons/spring_early/levels/pripyat = 15
+textures/seasons/spring_early/levels/zaton = 15
+textures/seasons/spring_early/map = 15
+textures/seasons/spring_early/trees = 16
+textures/seasons/spring_early/ui = 16
+textures/seasons/spring_late/levels/jupiter = 16
+textures/seasons/spring_late/levels/k00_marsh = 16
+textures/seasons/spring_late/levels/k01_darkscape = 16
+textures/seasons/spring_late/levels/k02_trucks_cemetery = 16
+textures/seasons/spring_late/levels/l01_escape = 16
+textures/seasons/spring_late/levels/l02_garbage = 16
+textures/seasons/spring_late/levels/l03_agroprom = 16
+textures/seasons/spring_late/levels/l04_darkvalley = 16
+textures/seasons/spring_late/levels/l05_bar = 16
+textures/seasons/spring_late/levels/l06_rostok = 16
+textures/seasons/spring_late/levels/l08_yantar = 16
+textures/seasons/spring_late/levels/l09_deadcity = 16
+textures/seasons/spring_late/levels/l10_limansk = 16
+textures/seasons/spring_late/levels/l10_radar = 16
+textures/seasons/spring_late/levels/l10_red_forest = 16
+textures/seasons/spring_late/levels/l11_hospital = 16
+textures/seasons/spring_late/levels/l11_pripyat = 16
+textures/seasons/spring_late/levels/l12_stancia = 16
+textures/seasons/spring_late/levels/l12_stancia_2 = 16
+textures/seasons/spring_late/levels/l13_generators = 16
+textures/seasons/spring_late/levels/new_military = 16
+textures/seasons/spring_late/levels/pripyat = 16
+textures/seasons/spring_late/levels/zaton = 16
+textures/seasons/spring_late/map = 17
+textures/seasons/spring_late/trees = 17
+textures/seasons/spring_late/ui = 17
+textures/seasons/spring_mid/levels/jupiter = 17
+textures/seasons/spring_mid/levels/k00_marsh = 17
+textures/seasons/spring_mid/levels/k01_darkscape = 17
+textures/seasons/spring_mid/levels/k02_trucks_cemetery = 17
+textures/seasons/spring_mid/levels/l01_escape = 17
+textures/seasons/spring_mid/levels/l02_garbage = 17
+textures/seasons/spring_mid/levels/l03_agroprom = 17
+textures/seasons/spring_mid/levels/l04_darkvalley = 17
+textures/seasons/spring_mid/levels/l05_bar = 17
+textures/seasons/spring_mid/levels/l06_rostok = 17
+textures/seasons/spring_mid/levels/l08_yantar = 17
+textures/seasons/spring_mid/levels/l09_deadcity = 17
+textures/seasons/spring_mid/levels/l10_limansk = 17
+textures/seasons/spring_mid/levels/l10_radar = 17
+textures/seasons/spring_mid/levels/l10_red_forest = 17
+textures/seasons/spring_mid/levels/l11_hospital = 17
+textures/seasons/spring_mid/levels/l11_pripyat = 17
+textures/seasons/spring_mid/levels/l12_stancia = 17
+textures/seasons/spring_mid/levels/l12_stancia_2 = 17
+textures/seasons/spring_mid/levels/l13_generators = 17
+textures/seasons/spring_mid/levels/new_military = 17
+textures/seasons/spring_mid/levels/pripyat = 17
+textures/seasons/spring_mid/levels/zaton = 18
+textures/seasons/spring_mid/map = 18
+textures/seasons/spring_mid/trees = 18
+textures/seasons/spring_mid/ui = 18
+textures/seasons/summer/levels/jupiter = 18
+textures/seasons/summer/levels/k00_marsh = 18
+textures/seasons/summer/levels/k01_darkscape = 18
+textures/seasons/summer/levels/k02_trucks_cemetery = 18
+textures/seasons/summer/levels/l01_escape = 18
+textures/seasons/summer/levels/l02_garbage = 18
+textures/seasons/summer/levels/l03_agroprom = 18
+textures/seasons/summer/levels/l04_darkvalley = 18
+textures/seasons/summer/levels/l05_bar = 18
+textures/seasons/summer/levels/l06_rostok = 18
+textures/seasons/summer/levels/l08_yantar = 18
+textures/seasons/summer/levels/l09_deadcity = 18
+textures/seasons/summer/levels/l10_limansk = 18
+textures/seasons/summer/levels/l10_radar = 18
+textures/seasons/summer/levels/l10_red_forest = 18
+textures/seasons/summer/levels/l11_hospital = 18
+textures/seasons/summer/levels/l11_pripyat = 18
+textures/seasons/summer/levels/l12_stancia = 18
+textures/seasons/summer/levels/l12_stancia_2 = 18
+textures/seasons/summer/levels/l13_generators = 18
+textures/seasons/summer/levels/new_military = 18
+textures/seasons/summer/levels/pripyat = 19
+textures/seasons/summer/levels/zaton = 19
+textures/seasons/summer/map = 19
+textures/seasons/summer/trees = 19
+textures/seasons/summer/ui = 19
+textures/seasons/winter/detail = 19
+textures/seasons/winter/grnd = 19
+textures/seasons/winter/levels/jupiter = 19
+textures/seasons/winter/levels/k00_marsh = 20
+textures/seasons/winter/levels/k01_darkscape = 20
+textures/seasons/winter/levels/k02_trucks_cemetery = 20
+textures/seasons/winter/levels/l01_escape = 20
+textures/seasons/winter/levels/l02_garbage = 20
+textures/seasons/winter/levels/l03_agroprom = 20
+textures/seasons/winter/levels/l04_darkvalley = 20
+textures/seasons/winter/levels/l05_bar = 20
+textures/seasons/winter/levels/l06_rostok = 20
+textures/seasons/winter/levels/l08_yantar = 20
+textures/seasons/winter/levels/l09_deadcity = 20
+textures/seasons/winter/levels/l10_limansk = 20
+textures/seasons/winter/levels/l10_radar = 20
+textures/seasons/winter/levels/l10_red_forest = 20
+textures/seasons/winter/levels/l11_hospital = 20
+textures/seasons/winter/levels/l11_pripyat = 20
+textures/seasons/winter/levels/l12_stancia = 20
+textures/seasons/winter/levels/l12_stancia_2 = 20
+textures/seasons/winter/levels/l13_generators = 20
+textures/seasons/winter/levels/new_military = 20
+textures/seasons/winter/levels/pripyat = 20
+textures/seasons/winter/levels/zaton = 20
+textures/seasons/winter/map = 20
+textures/seasons/winter/ui = 20
+textures/seasons        = 21
+textures/seasons/autumn/levels/jupiter = 22
+textures/seasons/autumn/levels/k00_marsh = 22
+textures/seasons/autumn/levels/k01_darkscape = 22
+textures/seasons/autumn/levels/k02_trucks_cemetery = 22
+textures/seasons/autumn/levels/l01_escape = 22
+textures/seasons/autumn/levels/l02_garbage = 22
+textures/seasons/autumn/levels/l03_agroprom = 22
+textures/seasons/autumn/levels/l04_darkvalley = 22
+textures/seasons/autumn/levels/l05_bar = 22
+textures/seasons/autumn/levels/l06_rostok = 22
+textures/seasons/autumn/levels/l08_yantar = 22
+textures/seasons/autumn/levels/l09_deadcity = 22
+textures/seasons/autumn/levels/l10_limansk = 22
+textures/seasons/autumn/levels/l10_radar = 22
+textures/seasons/autumn/levels/l10_red_forest = 22
+textures/seasons/autumn/levels/l11_hospital = 22
+textures/seasons/autumn/levels/l11_pripyat = 22
+textures/seasons/autumn/levels/l12_stancia = 22
+textures/seasons/autumn/levels/l12_stancia_2 = 22
+textures/seasons/autumn/levels/l13_generators = 22
+textures/seasons/autumn/levels/new_military = 22
+textures/seasons/autumn/levels/pripyat = 22
+textures/seasons/autumn/levels/zaton = 22
+textures/seasons/winter/trees = 22
+textures/seasons/winter/decal = 23
+textures/seasons/winter/roof = 23
+textures/seasons/winter/vine = 23
+textures/wpn            = 23
+textures/da             = 23
+meshes/da               = 00
+; The trees' SpeedTree models, a species in one bundle.
+meshes/da/trees/ace_pse_st1.st9         = 01
+meshes/da/trees/ace_pse_st2.st9         = 01
+meshes/da/trees/ace_pse_st3.st9         = 01
+meshes/da/trees/pop_nig_st1.st9         = 01
+meshes/da/trees/pop_nig_st2.st9         = 01
+meshes/da/trees/pop_nig_st3.st9         = 01
+meshes/da/trees/pop_nig_st4.st9         = 01
+meshes/da/trees/pop_nig_st5.st9         = 01
+meshes/da/trees/ulm_min_st1.st9         = 01
+meshes/da/trees/ulm_min_st2.st9         = 01
+meshes/da/trees/ace_pla_st1.st9         = 02
+meshes/da/trees/ace_pla_st2.st9         = 02
+meshes/da/trees/ace_pla_st3.st9         = 02
+meshes/da/trees/ace_pla_st4.st9         = 02
+meshes/da/trees/ace_pla_st5.st9         = 02
+meshes/da/trees/bet_pen_st1.st9         = 02
+meshes/da/trees/bet_pen_st2.st9         = 02
+meshes/da/trees/bet_pen_st3.st9         = 02
+meshes/da/trees/bet_pen_st4.st9         = 02
+meshes/da/trees/bet_pen_st5.st9         = 02
+meshes/da/trees/bet_pub_st1.st9         = 02
+meshes/da/trees/bet_pub_st2.st9         = 02
+meshes/da/trees/bet_pub_st3.st9         = 02
+meshes/da/trees/fra_pen_st1.st9         = 03
+meshes/da/trees/fra_pen_st2.st9         = 03
+meshes/da/trees/fra_pen_st3.st9         = 03
+meshes/da/trees/jug_reg_st1.st9         = 03
+meshes/da/trees/jug_reg_st2.st9         = 03
+meshes/da/trees/pop_can_st1.st9         = 03
+meshes/da/trees/pop_can_st2.st9         = 03
+meshes/da/trees/pop_can_st3.st9         = 03
+meshes/da/trees/que_rob_st1.st9         = 03
+meshes/da/trees/que_rob_st2.st9         = 03
+meshes/da/trees/que_rob_st3.st9         = 03
+meshes/da/trees/que_rob_st4.st9         = 03
+meshes/da/trees/que_rob_st5.st9         = 03
+meshes/da/trees/que_rob_st6.st9         = 03
+meshes/da/trees/que_rob_st7.st9         = 03
+meshes/da/trees/car_bet_st1.st9         = 04
+meshes/da/trees/car_bet_st2.st9         = 04
+meshes/da/trees/car_bet_st3.st9         = 04
+meshes/da/trees/car_bet_st4.st9         = 04
+meshes/da/trees/sal_fra_st1.st9         = 04
+meshes/da/trees/sal_fra_st2.st9         = 04
+meshes/da/trees/sal_fra_st3.st9         = 04
+meshes/da/trees/sor_auc_st1.st9         = 04
+meshes/da/trees/sor_auc_st2.st9         = 04
+meshes/da/trees/ulm_lae_st1.st9         = 04
+meshes/da/trees/ulm_lae_st2.st9         = 04
+meshes/da/trees/ulm_lae_st3.st9         = 04
+meshes/da/trees/ace_neg_st1.st9         = 05
+meshes/da/trees/ace_neg_st2.st9         = 05
+meshes/da/trees/ace_neg_st3.st9         = 05
+meshes/da/trees/mal_dom_st1.st9         = 05
+meshes/da/trees/mal_dom_st2.st9         = 05
+meshes/da/trees/mal_dom_st3.st9         = 05
+meshes/da/trees/pop_tre_st1.st9         = 05
+meshes/da/trees/pop_tre_st2.st9         = 05
+meshes/da/trees/pop_tre_st3.st9         = 05
+meshes/da/trees/pop_tre_st4.st9         = 05
+meshes/da/trees/pop_tre_st5.st9         = 05
+meshes/da/trees/sal_alb_st1.st9         = 05
+meshes/da/trees/sal_alb_st2.st9         = 05
+meshes/da/trees/sal_alb_st3.st9         = 05
+meshes/da/trees/aln_glu_st1.st9         = 06
+meshes/da/trees/aln_glu_st2.st9         = 06
+meshes/da/trees/aln_glu_st3.st9         = 06
+meshes/da/trees/aln_glu_st4.st9         = 06
+meshes/da/trees/aln_glu_st5.st9         = 06
+meshes/da/trees/pin_syl_st1.st9         = 06
+meshes/da/trees/pin_syl_st2.st9         = 06
+meshes/da/trees/pin_syl_st3.st9         = 06
+meshes/da/trees/pin_syl_st4.st9         = 06
+meshes/da/trees/pin_syl_st5.st9         = 06
+meshes/da/trees/pru_dom_st1.st9         = 06
+meshes/da/trees/pru_dom_st2.st9         = 06
+meshes/da/trees/que_rub_st1.st9         = 06
+meshes/da/trees/que_rub_st2.st9         = 06
+meshes/da/trees/que_rub_st3.st9         = 06
+meshes/da/trees/fra_exc_st1.st9         = 07
+meshes/da/trees/fra_exc_st2.st9         = 07
+meshes/da/trees/fra_exc_st3.st9         = 07
+meshes/da/trees/fra_exc_st4.st9         = 07
+meshes/da/trees/pic_abi_st1.st9         = 07
+meshes/da/trees/pic_abi_st2.st9         = 07
+meshes/da/trees/pic_abi_st3.st9         = 07
+meshes/da/trees/pic_abi_st4.st9         = 07
+meshes/da/trees/pop_alb_st1.st9         = 07
+meshes/da/trees/pop_alb_st2.st9         = 07
+meshes/da/trees/pop_alb_st3.st9         = 07
+meshes/da/trees/t_pru_cer_st1.st9       = 07
+meshes/da/trees/t_pru_cer_st2.st9       = 07
+meshes/da/trees/aes_hip_st1.st9         = 08
+meshes/da/trees/aes_hip_st2.st9         = 08
+meshes/da/trees/aes_hip_st3.st9         = 08
+meshes/da/trees/pyr_com_st1.st9         = 08
+meshes/da/trees/pyr_com_st2.st9         = 08
+meshes/da/trees/rob_pse_st1.st9         = 08
+meshes/da/trees/rob_pse_st2.st9         = 08
+meshes/da/trees/rob_pse_st3.st9         = 08
+meshes/da/trees/rob_pse_st4.st9         = 08
+meshes/da/trees/til_cor_st1.st9         = 08
+meshes/da/trees/til_cor_st2.st9         = 08
+meshes/da/trees/til_cor_st3.st9         = 08
+meshes/da/trees/til_cor_st4.st9         = 08
+
+; The bushes' SpeedTree models, a species in one bundle.
+meshes/da/shrubs/amo_fru_s1.st9         = 09
+meshes/da/shrubs/amo_fru_s2.st9         = 09
+meshes/da/shrubs/cha_rut_s1.st9         = 09
+meshes/da/shrubs/cha_rut_s2.st9         = 09
+meshes/da/shrubs/cra_mon_s1.st9         = 09
+meshes/da/shrubs/cra_mon_s2.st9         = 09
+meshes/da/shrubs/cra_mon_s3.st9         = 09
+meshes/da/shrubs/ros_can_s1.st9         = 09
+meshes/da/shrubs/ros_can_s2.st9         = 09
+meshes/da/shrubs/rub_cae_s1.st9         = 09
+meshes/da/shrubs/rub_cae_s2.st9         = 09
+meshes/da/shrubs/sal_acu_s1.st9         = 09
+meshes/da/shrubs/sal_acu_s2.st9         = 09
+meshes/da/shrubs/sal_ros_s1.st9         = 09
+meshes/da/shrubs/sal_ros_s2.st9         = 09
+meshes/da/shrubs/sal_vim_s1.st9         = 09
+meshes/da/shrubs/sal_vim_s2.st9         = 09
+meshes/da/shrubs/y_pic_abi_s1.st9       = 09
+meshes/da/shrubs/y_pic_abi_s2.st9       = 09
+meshes/da/shrubs/ame_spi_s1.st9         = 10
+meshes/da/shrubs/ame_spi_s2.st9         = 10
+meshes/da/shrubs/euo_eur_s1.st9         = 10
+meshes/da/shrubs/euo_eur_s2.st9         = 10
+meshes/da/shrubs/euo_ver_s1.st9         = 10
+meshes/da/shrubs/euo_ver_s2.st9         = 10
+meshes/da/shrubs/pru_cer_s1.st9         = 10
+meshes/da/shrubs/pru_cer_s2.st9         = 10
+meshes/da/shrubs/rib_uva_s1.st9         = 10
+meshes/da/shrubs/rib_uva_s2.st9         = 10
+meshes/da/shrubs/ros_maj_s1.st9         = 10
+meshes/da/shrubs/ros_maj_s2.st9         = 10
+meshes/da/shrubs/sal_cin_s1.st9         = 10
+meshes/da/shrubs/sal_cin_s2.st9         = 10
+meshes/da/shrubs/sal_cin_s3.st9         = 10
+meshes/da/shrubs/sal_pen_s1.st9         = 10
+meshes/da/shrubs/sal_pen_s2.st9         = 10
+meshes/da/shrubs/sam_nig_s1.st9         = 10
+meshes/da/shrubs/sam_nig_s2.st9         = 10
+meshes/da/shrubs/fra_aln_s1.st9         = 11
+meshes/da/shrubs/fra_aln_s2.st9         = 11
+meshes/da/shrubs/fra_aln_s3.st9         = 11
+meshes/da/shrubs/jun_com_s1.st9         = 11
+meshes/da/shrubs/jun_com_s2.st9         = 11
+meshes/da/shrubs/jun_com_s3.st9         = 11
+meshes/da/shrubs/lon_xyl_s1.st9         = 11
+meshes/da/shrubs/lon_xyl_s2.st9         = 11
+meshes/da/shrubs/phi_cor_s1.st9         = 11
+meshes/da/shrubs/phi_cor_s2.st9         = 11
+meshes/da/shrubs/rib_nig_s1.st9         = 11
+meshes/da/shrubs/rib_nig_s2.st9         = 11
+meshes/da/shrubs/rub_ida_s1.st9         = 11
+meshes/da/shrubs/rub_ida_s2.st9         = 11
+meshes/da/shrubs/sal_cap_s1.st9         = 11
+meshes/da/shrubs/sal_cap_s2.st9         = 11
+meshes/da/shrubs/sal_tri_s1.st9         = 11
+meshes/da/shrubs/sal_tri_s2.st9         = 11
+meshes/da/shrubs/sam_rac_s1.st9         = 11
+meshes/da/shrubs/sam_rac_s2.st9         = 11
+meshes/da/shrubs/cor_ave_s1.st9         = 12
+meshes/da/shrubs/cor_ave_s2.st9         = 12
+meshes/da/shrubs/cor_ave_s3.st9         = 12
+meshes/da/shrubs/cyt_sco_s1.st9         = 12
+meshes/da/shrubs/cyt_sco_s2.st9         = 12
+meshes/da/shrubs/hip_rha_s1.st9         = 12
+meshes/da/shrubs/hip_rha_s2.st9         = 12
+meshes/da/shrubs/pad_avi_s1.st9         = 12
+meshes/da/shrubs/pad_avi_s2.st9         = 12
+meshes/da/shrubs/sal_aur_s1.st9         = 12
+meshes/da/shrubs/sal_aur_s2.st9         = 12
+meshes/da/shrubs/syr_vul_s1.st9         = 12
+meshes/da/shrubs/syr_vul_s2.st9         = 12
+meshes/da/shrubs/vib_opu_s1.st9         = 12
+meshes/da/shrubs/vib_opu_s2.st9         = 12
+meshes/da/shrubs/y_pin_syl_s1.st9       = 12
+meshes/da/shrubs/y_pin_syl_s2.st9       = 12
+meshes/da/shrubs/y_pin_syl_s3.st9       = 12
